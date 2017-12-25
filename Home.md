@@ -18,7 +18,7 @@
 * 支持添加全局回调，在不影响底层输出的情况下，所有信息会回调至全局接口里，可以在这里按各种级别类型保存你需要的信息到文件中
 
 ## Screenshots
-![screenshots1](https://github.com/DesignQu/Tool-Log/blob/master/ImageFolder/screenshots1.png "screenshots1")
+![screenshots1](https://github.com/RockyQu/Tool-Log/blob/master/ImageFolder/screenshots1.png "screenshots1")
 
 ## Download
 Gradle:
@@ -27,10 +27,10 @@ compile 'com.logg:Logg:1.5.1'
 ```
 
 ## History
-[UpdateLog](https://github.com/DesignQu/Logg/releases)   
+[UpdateLog](https://github.com/RockyQu/Logg/releases)   
 
 ## Feedback
-* Project  [Submit Bug or Idea](https://github.com/DesignQu/Logg/issues)   
+* Project  [Submit Bug or Idea](https://github.com/RockyQu/Logg/issues)   
 
 ## Thanks
 [LogUtils](https://github.com/pengwei1024/LogUtils)  
@@ -38,12 +38,12 @@ compile 'com.logg:Logg:1.5.1'
 
 ## About Me
 * Email [china.rocky.coder@gmail.com](china.rocky.coder@gmail.com)  
-* Home [https://designqu.github.io](https://designqu.github.io)  
-* GitHub [https://github.com/DesignQu](https://github.com/DesignQu)  
+* Home [https://designqu.github.io](https://rockyqu.github.io)  
+* GitHub [https://github.com/DesignQu](https://github.com/RockyQu)  
 
 ## License
 ```
-Copyright 2016-2018 DesignQu
+Copyright 2016-2018 RockyQu
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
