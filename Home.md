@@ -18,7 +18,7 @@
 * 支持添加全局回调，在不影响底层输出的情况下，所有信息会回调至全局接口里，可以在这里按各种级别类型保存你需要的信息到文件中
 
 ## Screenshots
-![screenshots1](https://github.com/RockyQu/Tool-Log/blob/master/ImageFolder/screenshots1.png "screenshots1")
+![screenshots](https://github.com/RockyQu/Logg/blob/master/ImageFolder/screenshots.png "screenshots")
 
 ## Download
 Gradle:
