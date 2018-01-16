@@ -10,12 +10,12 @@
 <a href="http://www.methodscount.com/?lib=com.logg%3ALogg%3A1.5.1"><img src="https://img.shields.io/badge/Methods and size-296 | 29 KB-e91e63.svg"/></a>
 
 ## Features  
-* 支持所有基本数据类型、数组、Map、List、Bundle、Intent、Reference、Throwable、Collection  
-* 支持Json、XML格式化  
-* 不依赖任何第三方框架，纯原生编写  
-* 自定义解析器，当输入类型无法满足需求时或无法解析时，可实现Parser接口重写方法来添加自定义解析器  
-* 支持添加拦截器，添加拦截器后它会在最终打印输出前进行拦截处理，可以对日志信息进行重构处理  
-* 支持添加全局回调，在不影响底层输出的情况下，所有信息会回调至全局接口里，可以在这里按各种级别类型保存你需要的信息到文件中
+- [x] 支持所有基本数据类型、数组、Map、List、Bundle、Intent、Reference、Throwable、Collection  
+- [x] 支持Json、XML格式化  
+- [x] 不依赖任何第三方框架，纯原生编写  
+- [x] 自定义解析器，当输入类型无法满足需求时或无法解析时，可实现Parser接口重写方法来添加自定义解析器  
+- [x] 支持添加拦截器，添加拦截器后它会在最终打印输出前进行拦截处理，可以对日志信息进行重构处理  
+- [x] 支持添加全局回调，在不影响底层输出的情况下，所有信息会回调至全局接口里，可以在这里按各种级别类型保存你需要的信息到文件中
 
 ## Screenshots
 ![screenshots](https://github.com/RockyQu/Logg/blob/master/ImageFolder/screenshots.png "screenshots")
