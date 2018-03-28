@@ -1,5 +1,5 @@
 # Logg
-这是一个Android 轻量级简单易用的Log组件
+这是一个 Android 轻量级简单易用的Log组件
 
 [![](https://img.shields.io/badge/GitHub%20Pages-HOME-red.svg)](https://designqu.github.io/)  
 [![Build Status](https://travis-ci.org/RockyQu/Logg.svg?branch=master)](https://travis-ci.org/RockyQu/Logg)
