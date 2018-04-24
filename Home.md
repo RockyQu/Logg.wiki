@@ -12,8 +12,11 @@
 ## Features  
 - [x] 支持所有基本数据类型、数组、Map、List、Bundle、Intent、Reference、Throwable、Collection  
 - [x] 支持Json、XML格式化  
+- [x] 支持全局 Tag 
+- [x] 兼容 Android Studio 3.1.0 的 Logcat 显示错行问题
+- [x] 支持 Debug、Release 模式
 - [x] 不依赖任何第三方框架，纯原生编写  
-- [x] 自定义解析器，当输入类型无法满足需求时或无法解析时，可实现Parser接口重写方法来添加自定义解析器  
+- [x] 自定义解析器，当输入类型无法满足需求时或无法解析时，可实现 Parser 接口重写方法来添加自定义解析器  
 - [x] 支持添加拦截器，添加拦截器后它会在最终打印输出前进行拦截处理，可以对日志信息进行重构处理  
 - [x] 支持添加全局回调，在不影响底层输出的情况下，所有信息会回调至全局接口里，可以在这里按各种级别类型保存你需要的信息到文件中
 
@@ -23,7 +26,7 @@
 ## Download
 Gradle:
 ```
-compile 'com.logg:Logg:1.5.2'
+compile 'me.tool:Logg:1.6.0'
 ```
 
 ## History
